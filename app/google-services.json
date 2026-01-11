@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1074486210498",
+    "project_id": "alexabtestingcompose",
+    "storage_bucket": "alexabtestingcompose.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1074486210498:android:4c05fb7d1d4aad9338b05b",
+        "android_client_info": {
+          "package_name": "com.alex.yang.alexabtestingcompose"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1FThNYwB-WP3W6NlcXXaQwShIOTwbCjk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
